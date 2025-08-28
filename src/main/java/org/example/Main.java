@@ -8,7 +8,6 @@ import java.util.Scanner;
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-
         Scanner scanner = new Scanner(System.in);
 
         // Я добавил цикл, чтобы было удобнее во время тестирования.
@@ -43,8 +42,6 @@ public class Main {
             }
             scanner.nextLine();
         }
-
         //canner.close();
-
     }
 }
